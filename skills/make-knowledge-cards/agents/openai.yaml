@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "Convert articles or Markdown/TXT into 5-8 knowledge cards"
+  default_prompt: "Use $make-knowledge-cards to turn the pasted article into 5-8 knowledge cards"
